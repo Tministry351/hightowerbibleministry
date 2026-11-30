@@ -943,8 +943,11 @@ function searchStudies() {
 
   const cards = document.querySelectorAll(".searchable");
   const noResults = document.getElementById("noResults");
-
-  const sectionIds = [
+if (document.getElementById("studySearch").value.trim().toLowerCase() === "prophecy") {
+  window.location.href = "biblical-prophecy.html";
+  return;
+}
+    const sectionIds = [
     "start-here",
     "bible-books",
     "doctrine",

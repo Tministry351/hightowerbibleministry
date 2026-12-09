@@ -1,662 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-96W6ELLQJ8"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-96W6ELLQJ8');
-</script>
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Hightower Bible Ministry</title>
-
-  <style>  
-   
-    html {
-  scroll-behavior: smooth;
-}
-
-.contact-section {
-  background-color: white;
-  text-align: center;
-}
-
-.contact-box {
-  max-width: 760px;
-  margin: auto;
-  padding: 25px 20px;
-}
-
-.contact-box h2 {
-  color: #0b2d4f;
-  font-size: 36px;
-  margin-top: 8px;
-}
-
-.contact-box p {
-  font-size: 18px;
-  line-height: 1.7;
-  color: #4c5968;
-}
-
-.contact-email {
-  margin-top: 22px;
-  font-weight: bold;
-  color: #0b2d4f !important;
-}
-
-        body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      color: #1f2937;
-      background-color: #ffffff;
-      line-height: 1.6;
-    }
-
-    header {
-      background-color: #0b2d4f;
-      color: white;
-      padding: 18px 30px;
-    }
-
-.header-container {
-    max-width: 1100px;
-    margin: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-}
-    
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  }
-nav {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 18px;
-}
-.brand img {
-  width: 70px;
-  height: 70px;
-  object-fit: contain;
-}
-    .ministry-name {
-      font-size: 24px;
-      font-weight: bold;
-    }
-
-    nav a {
-  color: white;
-  text-decoration: none;  
-margin-left: 0;
-  font-size: 15px;
-  font-weight: 500;
-  transition: color 0.2s ease;
-}
-
-nav a:hover {
-  color: #d6a847;
-}
-  
-.hero {
-  background:
-    linear-gradient(rgba(7, 28, 50, 0.72), rgba(7, 28, 50, 0.72)),
-    url('https://images.unsplash.com/photo-1504052434569-70ad5836ab65?auto=format&fit=crop&w=1600&q=80');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  color: white;
-  text-align: center;
-  padding: 105px 20px;
-  min-height: 520px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-  color: white;
-  text-align: center;
-  padding: 105px 20px;
-  min-height: 520px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-} .hero-content {
-  max-width: 900px;
-  margin: auto;
-}
-
-.hero p.hero-kicker {
-  color: #d6a847;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  font-size: 34px;
-  font-weight: bold;
-  margin-bottom: 18px;
-}
-
-    .hero h1 {
-  color: white;
-  font-size: 52px;
-  margin-bottom: 18px;
-}
-
-.hero h2 {
-  color: #e5b75c;
-  font-size: 26px;
-  font-weight: normal;
-  margin-bottom: 25px;
-}
-
-.hero p {
-  max-width: 760px;
-  margin: 0 auto 30px;
-  font-size: 19px;
-  line-height: 1.7;
-}
-
-    .button {
-      display: inline-block;
-      background-color: #a47522;
-      color: white;
-      padding: 13px 25px;
-      text-decoration: none;
-      border-radius: 5px;
-      margin-top: 10px;
-    } .hero-buttons {
-  margin-top: 20px;
-}
-
-.hero-buttons .button {
-  margin: 8px;
-}
-
-.secondary-button {
-  background-color: transparent;
-  border: 2px solid white;
-}
-
-.secondary-button:hover {
-  background-color: white;
-  color: #0b2d4f;
-}
-
-    section {
-      max-width: 1000px;
-      margin: auto;
-      padding: 60px 25px;
-    }
-
-    section h2 {
-      color: #0b2d4f;
-      text-align: center;
-      font-size: 32px;
-    }
-.about-grid {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  gap: 40px;
-  align-items: center;
-  margin-bottom: 45px;
-}
-
-.about-text h2 {
-  text-align: left;
-  margin-top: 8px;
-}
-
-.section-kicker {
-  color: #b88425;
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  font-size: 14px;
-  font-weight: bold;
-  margin-bottom: 8px;
-}
-
-.purpose-box {
-  background: #0b2d4f;
-  color: white;
-  padding: 32px;
-  border-left: 6px solid #d6a847;
-  border-radius: 10px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.10);
-}
-
-.purpose-box h3 {
-  color: #e5b75c;
-  font-size: 26px;
-  margin-top: 0;
-}
-
-.purpose-box p {
-  margin-bottom: 0;
-  font-size: 17px;
-  line-height: 1.7;
-} 
-.three-columns {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-  margin-top: 35px;
-}
-    .card {
-  background: white;
-  padding: 30px 25px;
-  border-radius: 12px;
-  text-align: center;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-  border-top: 4px solid #d6a847;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 26px rgba(0,0,0,0.12);
-}
-
-.card h3 {
-  color: #0b2d4f;
-  font-size: 22px;
-  margin-top: 0;
-}
-
-.card p {
-  color: #4c5968;
-  line-height: 1.7;
-}
-    
-    .mission {
-      background-color: #0b2d4f;
-      color: white;
-      max-width: none;
-      text-align: center;
-    }
-
-    .mission div {
-      max-width: 900px;
-      margin: auto;
-    }
-
-    .mission h2 {
-      color: white;
-    }
-
-    footer {
-      background-color: #071e33;
-      color: white;
-      text-align: center;
-      padding: 25px;
-    }
-
-    @media (max-width: 700px) {
-      .hero h1 {
-        font-size: 34px;
-      }
-
-      nav {
-    margin-top: 12px;
-    display: flex;
-    gap: 16px;
-}
-
-      } 
-      nav a {
-        margin: 0 10px 0 0;
-      }
-      
-      .teaching-grid {
-  grid-template-columns: 1fr; 
-      }
-      
-      }
-    
-     .teaching-section {
-  background-color: #f5f7fa;
-}
-
-.teaching-intro {
-  max-width: 800px;
-  margin: 0 auto 45px;
-  text-align: center;
-}
-
-.teaching-intro h2 {
-  color: #0b2d4f;
-  font-size: 38px;
-  margin-top: 8px;
-}
-
-.teaching-intro p {
-  font-size: 18px;
-  line-height: 1.7;
-  color: #4c5968;
-}
-
-.teaching-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 28px;
-}
-
-.teaching-card {
-  background: white;
-  padding: 30px;
-  border-radius: 12px;
-  border-left: 5px solid #d6a847;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-}
-
-.teaching-card h3 {
-  color: #0b2d4f;
-  font-size: 23px;
-  margin-top: 0;
-}
-
-.teaching-card p {
-  color: #4c5968;
-  line-height: 1.7;
-  margin-bottom: 0;
-}
-    .teaching-link {
-  text-decoration: none;
-  display: block;
-}
-
-.teaching-link:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 26px rgba(0,0,0,0.12);
-}
-  </style>
-</head>
-
-<body>
-
-<header>
-  <div class="header-container">
-    <div class="brand">
-  <img src="hbm-logo.png.png" alt="Hightower Bible Ministry Logo">
-
-  <div class="ministry-name">
-    Hightower Bible Ministry
-  </div>
-</div>
-
-    <nav>
-      <a href="study-library.html">Study Library</a>
-     <a href="#about">About Us</a>
-     <a href="#teaching">Bible Teaching</a>
-     <a href="learn-gods-word.html">Learn God's Word</a>
-     <a href="live-gods-word.html">Live God's Word</a>
-     <a href="sermons.html">Sermons &amp; Messages</a>
-     <a href="New-to-Christianity.html"><strong>New to Christianity? Start Here</strong></a>
-     <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
-
- <section class="hero" id="home">
-
-  <div class="hero-content">
-
-    <p class="hero-kicker">Welcome to</p>
-
-    <h1>Hightower Bible Ministry</h1>
-    <p style="max-width:760px; margin:20px auto 30px;
-          font-family:Georgia, 'Times New Roman', serif;
-       font-size:1.1rem; font-style:italic;
-          line-height:1.7; color:#ffffff;">
-
-  <strong style="color:#c59a4a; font-family:Arial, Helvetica, sans-serif;
-                 font-style:normal;">
-    Psalm 18:2 KJV
-  </strong>
-  <br>
-
-  “The LORD is my rock, and my fortress, and my deliverer;
-  my God, my strength, in whom I will trust; my buckler,
-  and the horn of my salvation, and my high tower.”
-
-</p>
-    <h2>Teaching God's Word So People Can Understand It and Live It</h2>
-
-    <div class="hero-divider"></div>
-
-    <p>
-      Faithfully teaching Scripture verse by verse, proclaiming the Gospel
-      of Jesus Christ, and helping believers grow in spiritual maturity
-      and practical Christian living.
-    </p>
-
-    <div class="hero-buttons">
-      <a class="button" href="#about">
-        Learn More About the Ministry
-      </a>
-
-      <a class="button secondary-button" href="#teaching">
-        Explore Bible Teaching
-      </a>
-    </div>
-
-  </div>
-
-</section>
-
-</section>
-
-<section id="about">
-
- <div class="about-grid" style="display: flex; justify-content: center;">
-
-    <div class="about-text" style="text-align: center;">
-
-      <p class="section-kicker">About the Ministry</p>
-
-      <h2 style="text-align: center;">Welcome to Hightower Bible Ministry</h2>
-      <p>
-        Hightower Bible Ministry exists to glorify God by faithfully teaching
-        His Word verse by verse, equipping believers and non-believers to grow
-        in spiritual maturity, strengthening the local church, and proclaiming
-        the Gospel of Jesus Christ with truth, grace, and conviction.
-      </p>
-      <p>
-  Our purpose is to lead souls from the dominion of darkness,
-  help them live lives that glorify God,
-  and give them biblical tools that strengthen their Christian walk.
-</p>
-     <h3 style="color:#173b2b; margin-top:25px;">
-  Learn More About Hightower Bible Ministry
-</h3>
-     <div style="margin-top: 22px;">
-       
-  <a href="statement-of-faith.html"
-     style="display:inline-block; background-color:#c59a4a; color:#0b2d4f;
-            padding:12px 20px; border-radius:8px; text-decoration:none;
-            font-weight:bold;">
-    Statement of Faith
-  </a>
-        
-<a href="spiritual-dna.html"
-   style="display:inline-block; background-color:#c59a4a; color:#0b2d4f;
-          padding:12px 20px; border-radius:8px; text-decoration:none;
-          font-weight:bold; margin-left:12px;">
-  Our Spiritual DNA
-</a>
-          </div>
-
-         </div>
-
-  </div>
-
-<!-- New to Christianity Welcome Section -->
-<section id="new-christianity" style="
-  max-width: 900px;
-  margin: 40px auto;
-  padding: 35px 25px;
-  background: #f8f5ec;
-  border: 2px solid #c49a42;
-  border-radius: 12px;
-  text-align: center;
-">
-  <h2 style="color: #173b2b;">
-    New to Christianity? Start Here
-  </h2>
-
-  <p style="font-size: 18px; line-height: 1.8;">
+<html lang="en"><head><!-- Google Analytics --><script async src="https://www.googletagmanager.com/gtag/js?id=G-96W6ELLQJ8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-96W6ELLQJ8');</script><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Hightower Bible Ministry</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:17px/1.65 Arial,sans-serif;color:#24364a;background:#fff}a{color:inherit}header,footer,.welcome,.mission{background:#0b2d4f;color:white}header{padding:18px 24px}.brand{display:flex;align-items:center;justify-content:center;gap:14px}.brand img{width:64px;height:64px;object-fit:contain}.brand strong{font-size:23px;display:block}.brand small{color:#e5b75c}nav{display:flex;justify-content:center;gap:10px 22px;flex-wrap:wrap;margin:15px auto 0;max-width:1250px}nav a{text-decoration:none;font-size:14px;padding:6px 0}nav a:hover{color:#ffd98b}nav a:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #b88425;outline-offset:4px}.hero-photo{height:clamp(220px,32vw,440px);background:#d4c4a4 url('https://images.unsplash.com/photo-1504052434569-70ad5836ab65?auto=format&fit=crop&w=1600&q=80') center 53%/cover no-repeat}.welcome{text-align:center;padding:45px 20px 52px}.wrap{max-width:1120px;margin:auto;padding:48px 24px}.kicker{color:#94671d;text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:bold}.welcome .kicker,.mission .kicker{color:#ffd98b}h1,h2,h3{line-height:1.22;color:#0b2d4f;margin:0 0 16px}h1{font: bold clamp(35px,5vw,60px)/1.16 Georgia,serif;color:white;max-width:850px;margin:12px auto 20px}h2{font: bold clamp(26px,3vw,36px)/1.2 Georgia,serif}h3{font-size:22px}.center{text-align:center}.lead{max-width:760px;margin:12px auto 24px}.buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}.btn,.button{display:inline-block;text-decoration:none;background:#0b2d4f;color:white;padding:12px 20px;border-radius:7px;font-weight:bold;border:1px solid transparent;cursor:pointer;font-size:15px}.gold{background:#c59a4a;color:#102b45}.outline{background:transparent;color:white;border-color:#c59a4a}.btn:hover,.button:hover{filter:brightness(1.12)}.ivory{background:#faf7f0}.foundation blockquote{font:italic clamp(20px,2.4vw,28px)/1.65 Georgia,serif;max-width:900px;margin:20px auto;color:#0b2d4f}.rule{width:100px;border:0;border-top:2px solid #c59a4a;margin:20px auto}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.tile{background:#fff;border:1px solid #e7e0d5;border-radius:12px;overflow:hidden;box-shadow:0 7px 22px #0b2d4f12;display:flex;flex-direction:column}.tile-body{padding:24px;flex:1;display:flex;flex-direction:column;align-items:flex-start}.tile-body .btn{margin-top:auto}.tile p{margin:0 0 20px}.art{height:145px;display:grid;place-items:center;background:linear-gradient(135deg,#163c60,#0b2d4f);color:#ffd98b}.art svg{width:85px;height:85px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.panel{padding:30px;border:1px solid #e4d5b9;border-radius:12px;background:white}.feature{display:grid;grid-template-columns:1fr 1fr;gap:20px}.mission h2,.mission h3{color:#ffd98b}.mission .panel{background:#143858;border-color:#496078}.mission p{color:white}.resources{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.resource{display:block;padding:24px;border-radius:10px;border:1px solid #e4d5b9;text-decoration:none;background:white;border-left:4px solid #c59a4a}.resource span{font-weight:bold;color:#94671d}.resource:hover{border-color:#94671d}.contact-box{max-width:760px;margin:auto}.contact-box input,.contact-box textarea{border:1px solid #aab4bf;border-radius:6px;font:inherit}.contact-box label{font-weight:bold}.contact-email{overflow-wrap:anywhere}footer{text-align:center;padding:26px}.notice{font-size:13px;color:#526577;text-align:center;padding:8px;background:#f4f5f6}@media(max-width:760px){.grid,.split,.feature,.resources{grid-template-columns:1fr}.wrap{padding:34px 18px}.brand strong{font-size:19px}.brand img{width:50px;height:50px}nav{gap:6px 15px}.welcome{padding:35px 18px}.panel{padding:22px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Version 2 refinements */
+.hero-photo{height:clamp(170px,23vw,310px);background:linear-gradient(0deg,rgba(11,45,79,.09),rgba(197,154,74,.06)),url('https://images.unsplash.com/photo-1593485589800-579b43749b15?auto=format&fit=crop&w=1800&q=80') center 55%/cover no-repeat,#d4c4a4}
+.welcome{padding:32px 20px 38px} .welcome h1{font-size:clamp(32px,4.3vw,54px);margin:10px auto 14px} .welcome .lead{margin-bottom:12px} .welcome .buttons{margin-top:16px}
+.art{height:190px;position:relative;overflow:hidden} .art svg{position:absolute} .card-photo{position:relative;width:100%;height:100%;object-fit:cover;display:block} .feature-photo-panel{padding:0 26px 24px;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start} .feature-photo{width:calc(100% + 52px);height:190px;object-fit:cover;margin:0 -26px 22px;background:#e8dfcf} .feature-photo-panel .btn{margin-top:auto} .feature-photo-panel p:last-child{margin-bottom:0} .mission .split{align-items:stretch} .resource-icon{width:32px;height:32px;stroke:#a47522;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px} .resource{display:flex;flex-direction:column;align-items:flex-start} .resource span{margin-top:auto} .weekly{background:#0b2d4f;color:white} .weekly-photo{width:100%;height:clamp(140px,17vw,220px);object-fit:cover;display:block;background:#294e55} .weekly .kicker,.weekly strong{color:#ffd98b} .weekly blockquote{font:italic clamp(22px,3vw,32px)/1.5 Georgia,serif;margin:22px auto;max-width:900px} .weekly .lead{margin-bottom:0} .photo-credits{font-size:12px;margin:15px auto 0;color:#d6e1eb;max-width:700px} .photo-credits a{display:inline-block;margin:4px 8px} .photo-credits summary{cursor:pointer} .tile,.resource{transition:box-shadow .2s,transform .2s} .tile:hover,.resource:hover{transform:translateY(-3px);box-shadow:0 9px 24px #0b2d4f19} @media(max-width:760px){.art,.feature-photo{height:180px} .welcome{padding:30px 18px}} @media(prefers-reduced-motion:reduce){.tile,.resource{transition:none} .tile:hover,.resource:hover{transform:none}}
+</style></head><body><header><div class="brand"><img alt="Hightower Bible Ministry Logo" src="hbm-logo.png.png"/><div><strong>Hightower Bible Ministry</strong><small>Grounded in Truth, Growing in Christ</small></div></div><nav>
+<a href="study-library.html">Study Library</a>
+<a href="#about">About Us</a>
+<a href="#teaching">Bible Teaching</a>
+<a href="learn-gods-word.html">Learn God's Word</a>
+<a href="live-gods-word.html">Live God's Word</a>
+<a href="sermons.html">Sermons &amp; Messages</a>
+<a href="New-to-Christianity.html"><strong>New to Christianity? Start Here</strong></a>
+<a href="#contact">Contact</a>
+</nav></header><main><section id="home"><div aria-label="Open Bible outdoors at sunrise" class="hero-photo" role="img"></div><div class="welcome"><div class="kicker">Welcome to Hightower Bible Ministry</div><h1>Discover His Truth.<br/>Grow in His Word.<br/>Live Your Faith.</h1><p class="lead">Teaching God's Word so people can understand it and live it.</p><div class="buttons"><a class="btn gold" href="study-library.html">Explore Bible Studies</a><a class="btn outline" href="New-to-Christianity.html">Begin Your Journey →</a></div></div></section><section class="ivory foundation"><div class="wrap center"><h2>Our Spiritual Foundation</h2><hr class="rule"/><blockquote>“The LORD is my rock, and my fortress, and my deliverer; my God, my strength, in whom I will trust; my buckler, and the horn of my salvation, and <strong>my high tower.</strong>”</blockquote><div class="kicker">Psalm 18:2 — KJV</div></div></section><section class="wrap"><div class="center"><div class="kicker">Your Spiritual Journey</div><h2>Learn. Grow. Live.</h2><p class="lead">Discover biblical truth and apply it to your everyday life.</p></div><div class="grid"><article class="tile"><div class="art"><svg viewbox="0 0 64 64"><path d="M8 13q12-4 24 4v34q-12-8-24-4zM32 17q12-8 24-4v34q-12-4-24 4z"></path></svg><img alt="Bible, notebook and study supplies" class="card-photo" decoding="async" loading="lazy" onerror="this.style.visibility='hidden'" src="https://images.unsplash.com/photo-1760720962368-2ef7a18f7305?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div><div class="tile-body"><h3>Learn God's Word</h3><p>
+        Discover what Scripture teaches through clear and understandable
+        verse-by-verse Bible teaching.
+      </p><a class="btn" href="learn-gods-word.html">Start Learning →</a></div></article><article class="tile"><div class="art"><svg viewbox="0 0 64 64"><path d="M32 54V20M32 35Q10 35 10 15q22 0 22 20M32 27Q54 27 54 7q-22 0-22 20M20 54h24"></path></svg><img alt="River flowing through sunlit trees" class="card-photo" decoding="async" loading="lazy" onerror="this.style.visibility='hidden'" src="https://images.unsplash.com/photo-1745844791749-2e91925eb7d3?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div><div class="tile-body"><h3>Grow in Christ</h3><p>
+        Develop a stronger Christian walk through biblical truth and
+        practical application.
+      </p><a class="btn" href="grow-in-christ.html">Start Growing →</a></div></article><article class="tile"><div class="art"><svg viewbox="0 0 64 64"><path d="M32 49S7 34 7 20Q7 7 20 9q8 0 12 9 4-9 12-9 13-2 13 11Q57 34 32 49z"></path></svg><img alt="Volunteers packing food for others" class="card-photo" decoding="async" loading="lazy" onerror="this.style.visibility='hidden'" src="https://images.unsplash.com/photo-1593113616828-6f22bca04804?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div><div class="tile-body"><h3>Live God's Word</h3><p>
+        Learn how biblical truth applies to everyday life, marriage,
+        family, relationships, and Christian service.
+      </p><a class="btn" href="live-gods-word.html">Start Living →</a></div></article></div></section><section class="ivory" id="new-christianity"><div class="wrap center"><div class="kicker">A place to begin</div><h2>New to Christianity? Start Here</h2><p style="font-size: 18px; line-height: 1.8;">
     Are you curious about Jesus Christ or wondering
     what it means to become a Christian?
-  </p>
-
-  <p style="font-size: 17px; line-height: 1.8;">
+  </p><p style="font-size: 17px; line-height: 1.8;">
     Whether you are exploring faith for the first time
     or beginning your walk with Christ, these lessons
     will help you understand God's Word and discover
     your next step.
-  </p>
-
-  <a href="New-to-Christianity.html" style="
-    display: inline-block;
-    background: #bd9139;
-    color: #171e17;
-    padding: 14px 24px;
-    margin-top: 15px;
-    border-radius: 7px;
-    text-decoration: none;
-    font-weight: bold;
-    line-height: 1.5;
-  ">
-    Explore New to Christianity Lessons
-  </a>
-
-</section>
-<!-- End New to Christianity Welcome Section -->
-<!-- TEMPORARY SEASONAL SECTION - REMOVE AFTER HOLIDAYS -->
-
-<section id="seasonal-messages" style="
-  max-width: 950px;
-  margin: 35px auto;
-  padding: 30px 25px;
-  background: #faf4e8;
-  border: 2px solid #c59a4a;
-  border-radius: 12px;
-  text-align: center;
-">
-
-  <h2 style="color:#173b2b; margin-top:0;">
-    Seasonal Biblical Conversations
-  </h2>
-
-  <p>
-    Read thoughtful biblical reflections
-    on Thanksgiving and Christmas.
-  </p>
-
-  <div style="
-    margin-top: 22px;
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-    flex-wrap: wrap;
-  ">
-
-    <a href="thanksgiving-biblical-perspective.html"
-       style="
-         background:#c59a4a;
-         color:#173b2b;
-         text-decoration:none;
-         font-weight:bold;
-         padding:12px 20px;
-         border-radius:7px;
-       ">
-      Thanksgiving — A Biblical Conversation
-    </a>
-
-    <a href="christmas-biblical-perspective.html"
-       style="
-         background:#c59a4a;
-         color:#173b2b;
-         text-decoration:none;
-         font-weight:bold;
-         padding:12px 20px;
-         border-radius:7px;
-       ">
-      Christmas — A Biblical Conversation
-    </a>
-
-  </div>
-
-</section>
-
-<!-- END TEMPORARY SEASONAL SECTION -->
-
-  <div class="three-columns">
-
-        <div class="card">
-      <h3>Learn God's Word</h3>
-      <p>
-        Discover what Scripture teaches through clear and understandable
-        verse-by-verse Bible teaching.
-      </p> 
-      
-      <a class="button" href="learn-gods-word.html">Start Learning</a>
-    </div>
-
-    <div class="card">
-      <h3>Grow in Christ</h3>
-      <p>
-        Develop a stronger Christian walk through biblical truth and
-        practical application.
-      </p>
-     
-<a class="button" href="grow-in-christ.html">Start Growing</a>
-
-</div>
-   
-    <div class="card">
-      <h3>Live God's Word</h3>
-      <p>
-        Learn how biblical truth applies to everyday life, marriage,
-        family, relationships, and Christian service.
-      </p>
-      <a class="button" href="live-gods-word.html">Start Living</a>
-    </div>
-
-  </div>
-
-</section>
-</section>
-
-<section class="mission">
-
-  <div>
-
-    <h2>Our Mission</h2>
-    <p>
+  </p><a class="btn gold" href="New-to-Christianity.html">Explore New to Christianity Lessons →</a></div></section><section class="wrap" id="seasonal-messages"><div class="center"><div class="kicker">Featured Teaching</div><h2>Explore Our Latest Teaching</h2></div><div class="feature"><article class="panel feature-photo-panel"><img alt="Open Bible resting in sunlight" class="feature-photo" decoding="async" loading="lazy" onerror="this.style.display='none'" src="https://images.unsplash.com/photo-1504052434569-70ad5836ab65?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/><div class="kicker">In-depth Bible study</div><h3>Romans Chapter 3</h3><p>The Universal Need for God's Righteousness</p><a class="btn" href="romans-3-in-depth.html">Explore the Study →</a></article><article class="panel feature-photo-panel"><img alt="Christmas nativity figurines and lights" class="feature-photo" decoding="async" loading="lazy" onerror="this.style.display='none'" src="https://images.unsplash.com/photo-1765470383216-e85115a77822?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/><div class="kicker">Seasonal Biblical Conversations</div><h3>Christmas: Have We Lost Sight of Jesus Christ?</h3><p>Read thoughtful biblical reflections on the Christmas season.</p><a class="btn" href="christmas-biblical-perspective.html">Read the Message →</a></article></div></section><section class="ivory" id="about"><div class="wrap center"><div class="kicker">About the Ministry</div><h2>Welcome to Hightower Bible Ministry</h2><p>Welcome to a place where you can explore Scripture, discover the Gospel of Jesus Christ, and grow in your understanding of God's Word.</p><p>
+  Our purpose is to lead souls from the dominion of darkness,
+  help them live lives that glorify God,
+  and give them biblical tools that strengthen their Christian walk.
+</p><div class="buttons"><a class="btn gold" href="statement-of-faith.html">Statement of Faith</a><a class="btn gold" href="spiritual-dna.html">Our Spiritual DNA</a></div></div></section><section class="mission"><div class="wrap"><div class="split"><div class="panel">
+<h2>Our Mission</h2>
+<p>
   Hightower Bible Ministry exists to glorify God by faithfully teaching His Word
   verse by verse, equipping believers and non-believers to grow in spiritual
   maturity, strengthening the local church, and proclaiming the Gospel of
   Jesus Christ with truth, grace, and conviction.
 </p>
-
-  </div>
-
-
-<div style="margin-top: 45px;">
-  <h2>Our Vision</h2>
-
-  <p>
+</div><div class="panel">
+<h2>Our Vision</h2>
+<p>
     To see lives transformed through the truth
     of God's Word, as individuals come to know
     Jesus Christ as Savior, grow in spiritual
@@ -664,163 +52,57 @@ nav a:hover {
     who share the Gospel and encourage others
     in their walk with Christ.
   </p>
-</div>
-
-<div style="margin-top: 35px;">
-  <h2>Our Ministry Motto</h2>
-
-  <p style="font-size: 1.3rem; font-weight: bold;">
+</div></div><div class="center" style="margin-top:30px">
+<h2>Our Ministry Motto</h2>
+<p style="font-size: 1.3rem; font-weight: bold;">
     Grounded in Truth, Growing in Christ
   </p>
-
-  <p>
+<p>
     Established in the truth of God's Word
     and continually growing in the grace
     and knowledge of Jesus Christ.
   </p>
-
-  <p>
-    John 17:17 &bull; 2 Peter 3:18
+<p>
+    John 17:17 • 2 Peter 3:18
   </p>
-</div>
-
-</section>
-
-<section id="teaching" class="teaching-section">
-
-  <div class="teaching-intro">
-    <p class="section-kicker">Bible Teaching</p>
-
-    <h2>Teaching Scripture Clearly and Faithfully</h2>
-
-    <p>
-      Hightower Bible Ministry is committed to helping people understand
-      God's Word, grow in spiritual maturity, and apply biblical truth
-      to everyday life.
-    </p>
-  </div>
-
-  <div class="teaching-grid">
-
-   <a href="study-library.html" class="teaching-card teaching-link">
-  <h3>Study Library</h3>
-  <p>
+</div></div></section><section class="wrap" id="teaching"><div class="center"><div class="kicker">Bible Teaching</div><h2>Teaching Scripture Clearly and Faithfully</h2><p class="lead">Explore Bible studies, messages and practical resources for spiritual growth.</p></div><div class="resources"><a class="resource" href="study-library.html"><svg aria-hidden="true" class="resource-icon" viewbox="0 0 24 24"><path d="M4 5h7l2 2h7v14H4z M8 10h8 M8 14h8"></path></svg><h3>Study Library</h3><p>
     Find Bible studies, biblical doctrine, Christian growth lessons,
     practical Christian living resources, and sermons by subject.
-  </p>
-</a>
-    <a href="sermons.html" class="teaching-card teaching-link">
-  <h3>Sermons and Messages</h3>
-  <p>
+  </p><span>Explore →</span></a><a class="resource" href="sermons.html"><svg aria-hidden="true" class="resource-icon" viewbox="0 0 24 24"><path d="M9 4h6v10a3 3 0 0 1-6 0z M5 12v2a7 7 0 0 0 14 0v-2 M12 21v-3 M8 21h8"></path></svg><h3>Sermons and Messages</h3><p>
     Biblical messages focused on truth, spiritual growth,
     encouragement, and practical Christian living.
-  </p>
-</a>
-    <a href="christian-living.html" class="teaching-card teaching-link">
-  <h3>Practical Christian Living</h3>
-  <p>
+  </p><span>Explore →</span></a><a class="resource" href="christian-living.html"><svg aria-hidden="true" class="resource-icon" viewbox="0 0 24 24"><path d="M12 20S3 14 3 8a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6-9 12-9 12z"></path></svg><h3>Practical Christian Living</h3><p>
     Biblical guidance for marriage, family, relationships,
     discipleship, spiritual maturity, and everyday decisions.
-  </p>
-</a>
-  <a href="resources.html" class="teaching-card teaching-link">
-  <h3>Printable Resources</h3>
-  <p>
+  </p><span>Explore →</span></a><a class="resource" href="resources.html"><svg aria-hidden="true" class="resource-icon" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6z M14 3v5h4 M9 12h6 M9 16h6"></path></svg><h3>Printable Resources</h3><p>
     Bible studies, outlines, teaching notes, and printable materials
     designed to help individuals and small groups study God's Word.
-  </p>
-</a>
-    </div>
-
-
-
-  
-</section>
-
-<section id="doctrine" class="teaching-section">
-
-  <div class="teaching-intro">
-    <p class="section-kicker">Biblical Truths &amp; Sound Doctrine</p>
-
-    <h2>Grounded in Truth. Growing in Christ.</h2>
-
-    <p>
+  </p><span>Explore →</span></a></div></section><section class="ivory" id="doctrine"><div class="wrap center">
+<p class="kicker">Biblical Truths &amp; Sound Doctrine</p>
+<h2>Grounded in Truth. Growing in Christ.</h2>
+<p>
       Hightower Bible Ministry is committed to faithfully
       teaching the essential truths and doctrines of Scripture.
       Our goal is to help believers and unbelievers understand
       God's Word, develop a strong biblical foundation, and
       grow in spiritual maturity.
     </p>
-
-    <p>
+<p>
       Each lesson includes biblical observations,
       interpretation, supporting Scriptures, and
       practical applications for Christian living.
     </p>
-  </div>
-
-
-</section>
-
-
-  
-  <section id="contact" class="contact-section">
-
-  <div class="contact-box">
-
-    <p class="section-kicker">Get in Touch</p>
-
-    <h2>Contact Hightower Bible Ministry</h2>
-
-    <p>
-      Have a Bible question, prayer request, ministry inquiry,
-      or would you like more information about a Bible study?
-      We would be glad to hear from you.
-    </p>
-
-    <a class="button" href="mailto:contact@hightowerbibleministry.org">
-      Email Hightower Bible Ministry
-    </a>
-
-    <p class="contact-email">
-      contact@hightowerbibleministry.org
-    </p>
-<form id="contact-form" action="https://formspree.io/f/xwlvpkyn" method="POST"
-      style="max-width: 600px; margin: 30px auto 0; text-align: left;">
-
-  <label for="name">Name</label>
-  <input type="text" id="name" name="name" required
-         style="width: 100%; padding: 12px; margin: 6px 0 16px;">
-
-  <label for="email">Email Address</label>
-  <input type="email" id="email" name="email" required
-         style="width: 100%; padding: 12px; margin: 6px 0 16px;">
-
-  <label for="subject">Subject</label>
-  <input type="text" id="subject" name="subject"
-         style="width: 100%; padding: 12px; margin: 6px 0 16px;">
-
-  <label for="message">Message</label>
-  <textarea id="message" name="message" rows="6" required
-            style="width: 100%; padding: 12px; margin: 6px 0 16px;"></textarea>
-
-  <button type="submit" class="button">Send Message</button>
-
-</form>
- <p id="form-status" style="text-align:center; font-weight:bold;"></p>
-  </div>
-</section>
-
-<footer>
-
-  <p>
-    © 2026 Hightower Bible Ministry
-    <br>
-    To God Be the Glory
-  </p>
-
-</footer>
-<script>
+<a class="btn" href="learn-gods-word.html">Explore Biblical Teaching →</a></div></section><section class="weekly center"><img alt="Sunlight shining through trees onto a forest path" class="weekly-photo" decoding="async" loading="lazy" onerror="this.style.display='none'" src="https://images.unsplash.com/photo-1571838081649-888aca731232?auto=format&amp;fit=crop&amp;w=1600&amp;q=80"/><div class="wrap"><div class="kicker">Scripture of the Week</div><blockquote>“Thy word is a lamp unto my feet, and a light unto my path.”</blockquote><strong>Psalm 119:105 — KJV</strong><hr class="rule"/><p class="lead">Allow God’s Word to guide your decisions, strengthen your faith, and direct your steps throughout this week.</p></div></section><section class="ivory" id="contact"><div class="wrap contact-box"><div class="center"><div class="kicker">Get in Touch</div><h2>Contact Hightower Bible Ministry</h2><p>Have a Bible question, prayer request, ministry inquiry, or would you like more information about a Bible study? We would be glad to hear from you.</p><a class="btn gold" href="mailto:contact@hightowerbibleministry.org">Email Hightower Bible Ministry</a><p class="contact-email">contact@hightowerbibleministry.org</p></div><form action="https://formspree.io/f/xwlvpkyn" id="contact-form" method="POST" style="max-width: 600px; margin: 30px auto 0; text-align: left;">
+<label for="name">Name</label>
+<input id="name" name="name" required="" style="width: 100%; padding: 12px; margin: 6px 0 16px;" type="text"/>
+<label for="email">Email Address</label>
+<input id="email" name="email" required="" style="width: 100%; padding: 12px; margin: 6px 0 16px;" type="email"/>
+<label for="subject">Subject</label>
+<input id="subject" name="subject" style="width: 100%; padding: 12px; margin: 6px 0 16px;" type="text"/>
+<label for="message">Message</label>
+<textarea id="message" name="message" required="" rows="6" style="width: 100%; padding: 12px; margin: 6px 0 16px;"></textarea>
+<button class="button" type="submit">Send Message</button>
+</form><p id="form-status" role="status"></p></div></section></main><footer>© 2026 Hightower Bible Ministry<br/>Grounded in Truth, Growing in Christ<br/>To God Be the Glory<details class="photo-credits"><summary>Photography credits</summary><a href="https://unsplash.com/photos/4uX_r8OhJ_o">Aaron Burden / Unsplash</a><a href="https://unsplash.com/photos/mJ-IXqa39G8">Kelly Sikkema / Unsplash</a><a href="https://unsplash.com/photos/wLsaOQif33o">Travis Fish / Unsplash</a><a href="https://unsplash.com/photos/qvzjG2pF4bE">Joel Muniz / Unsplash</a><a href="https://unsplash.com/photos/VbcEb-Fkuzs">Aaron Burden / Unsplash</a><a href="https://unsplash.com/photos/2IoZzZLLbDI">G / Unsplash</a><a href="https://unsplash.com/photos/B39sytfI0-4">James Wainscoat / Unsplash</a></details></footer><script>
   const form = document.getElementById("contact-form");
   const status = document.getElementById("form-status");
 
@@ -848,6 +130,4 @@ nav a:hover {
       status.textContent = "There was a problem sending your message. Please try again.";
     }
   });
-</script>
-</body>
-</html>
+</script></body></html>

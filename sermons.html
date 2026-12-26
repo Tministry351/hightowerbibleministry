@@ -345,6 +345,67 @@
       .message-chooser, .top-button { display: none; }
     }
 
+  
+    /* Responsive video message library */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .video-grid .message-card {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      max-width: none;
+      min-width: 0;
+      margin: 0;
+    }
+
+    .video-grid .message-info {
+      flex: 1;
+      padding: 24px;
+      text-align: left;
+    }
+
+    .video-grid .message-info h3 {
+      color: var(--navy);
+      line-height: 1.3;
+      font-size: 1.45rem;
+      margin: 0 0 12px;
+      overflow-wrap: anywhere;
+    }
+
+    .video-grid .message-info p {
+      margin: 8px 0;
+    }
+
+    .video-grid .message-label {
+      color: var(--blue);
+      font-size: .82rem;
+      letter-spacing: .9px;
+      margin-bottom: 8px;
+    }
+
+    .video-grid .video-container {
+      max-width: none;
+      width: 100%;
+      margin: auto 0 0;
+      flex: none;
+    }
+
+    @media (max-width: 700px) {
+      .video-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+      }
+
+      .video-grid .message-info {
+        padding: 20px;
+      }
+    }
+
   </style>
 </head>
 
@@ -408,6 +469,28 @@
   Hightower Bible Ministry and other featured speakers.
 </p>
 
+<div class="video-grid">
+<article class="message-card">
+  <div class="message-info">
+    <h3>Amadeo Christmas Eve Service</h3>
+    <p><strong>Church:</strong> Amadeo Church</p>
+    <p><strong>Message length:</strong> 0:00–1:06:55</p>
+  </div>
+  <div class="video-container">
+    <iframe loading="lazy" src="https://www.youtube.com/embed/NlEtjTQKOdY?start=0&amp;end=4015" title="Amadeo Christmas Eve Service" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  </div>
+</article>
+
+<article class="message-card">
+  <div class="message-info">
+    <h3>HBM — When Entertainment Presents a Counterfeit God</h3>
+    <p><strong>Speaker:</strong> Tommy Hightower</p>
+    <p><strong>Message length:</strong> 0:00–3:37</p>
+  </div>
+  <div class="video-container">
+    <iframe loading="lazy" src="https://www.youtube.com/embed/8JYbbZ5zhDw?start=0&amp;end=217" title="HBM — When Entertainment Presents a Counterfeit God" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  </div>
+</article>
 <article class="message-card">
 
   <div class="message-info">
@@ -426,10 +509,7 @@
 
   <div class="video-container">
 
-    <iframe loading="lazy"
-      src="https://www.youtube.com/embed/cVUgeZZIZSw"
-      title="The Narrow Gate"
-      allowfullscreen>
+    <iframe loading="lazy" src="https://www.youtube.com/embed/cVUgeZZIZSw" title="The Narrow Gate" allowfullscreen>
     </iframe>
 
   </div>
@@ -443,9 +523,9 @@
         Video Message
       </div>
 
-      <h2>
+      <h3>
         From the Pit to Praise
-      </h2>
+      </h3>
 
       <div class="scripture">
         Psalm 30
@@ -464,11 +544,7 @@
 
     <div class="video-container">
 
-      <iframe loading="lazy"
-        src="https://www.youtube.com/embed/0oBGKJoGWg4?start=1621&end=3408"
-        title="From the Pit to Praise - Psalm 30"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen>
+      <iframe loading="lazy" src="https://www.youtube.com/embed/0oBGKJoGWg4?start=1621&amp;end=3408" title="From the Pit to Praise - Psalm 30" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
       </iframe>
 
     </div>
@@ -483,9 +559,9 @@
       Recommended Message
     </div>
 
-    <h2>
-      The Church & AI
-    </h2>
+    <h3>
+      The Church &amp; AI
+    </h3>
 
     <p>
       <strong>Speaker:</strong> Kristopher Rainwater<br>
@@ -504,11 +580,7 @@
 
   <div class="video-container">
 
-    <iframe loading="lazy"
-      src="https://www.youtube.com/embed/4Ilxw0S284E?start=1225&end=4090"
-      title="The Church & AI | Kristopher Rainwater | Epic Christian Church"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-      allowfullscreen>
+    <iframe loading="lazy" src="https://www.youtube.com/embed/4Ilxw0S284E?start=1225&amp;end=4090" title="The Church &amp; AI | Kristopher Rainwater | Epic Christian Church" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
     </iframe>
 
   </div>
@@ -518,30 +590,24 @@
 
   <article class="message-card">
 
-  <div class="message-info" style="text-align:center;">
+  <div class="message-info">
 
-    <h2>My Testimony: The Journey That Shaped Me</h2>
+    <h3>My Testimony: The Journey That Shaped Me</h3>
 
     <p>
       A testimony of God’s grace, deliverance, and transforming power.
     </p>
 
-    <div style="position:relative; width:100%; max-width:560px;
-            aspect-ratio:16/9; margin:20px auto 0;">
+    </div>
 
-      <iframe loading="lazy"
-        src="https://www.youtube.com/embed/7VAYcnhBJRA"
-        title="My Testimony: The Journey That Shaped Me"
-        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
+<div class="video-container">
+
+      <iframe loading="lazy" src="https://www.youtube.com/embed/7VAYcnhBJRA" title="My Testimony: The Journey That Shaped Me" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen>
       </iframe>
 
    </div>
 
-   </div>
-
-</article>
+   </article>
 
  <div class="message-card">
 
@@ -549,7 +615,7 @@
 
     <div class="message-label">VIDEO MESSAGE</div>
 
-    <h2>Psalm 41</h2>
+    <h3>Psalm 41</h3>
 
     <p class="scripture">Psalm 41</p>
 
@@ -565,12 +631,7 @@
 
   <div class="video-container">
 
-    <iframe loading="lazy"
-      src="https://www.youtube.com/embed/p0H2uoFbkKk?start=307&amp;end=2410"
-      title="Psalm 41 — Elder Noah Cloud"
-      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
+    <iframe loading="lazy" src="https://www.youtube.com/embed/p0H2uoFbkKk?start=307&amp;end=2410" title="Psalm 41 — Elder Noah Cloud" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen>
     </iframe>
 
   </div>
@@ -580,9 +641,9 @@
 
   <div class="message-info">
 
-  <h2 style="color:#0b2d4f; margin-top:0;">
+  <h3>
     Psalm 43
-  </h2>
+  </h3>
 
   <p>
     <strong>Speaker:</strong> Pastor Ben Cloud<br>
@@ -594,28 +655,21 @@
     A biblical message from Psalm 43.
   </p>
 
-  <div style="position:relative; width:100%; max-width:560px;
-            aspect-ratio:16/9; margin:20px auto 0;">
+  </div>
 
-    <iframe loading="lazy"
-      id="psalm43-player"
-     src="https://www.youtube.com/embed/quEtzzf4p_4?start=0&end=2580&rel=0&enablejsapi=1"
-      title="Psalm 43 - Pastor Ben Cloud - October 25, 2026"
-      style="width:100%; height:100%; border:0; border-radius:8px;"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
+<div class="video-container">
+
+    <iframe loading="lazy" id="psalm43-player" src="https://www.youtube.com/embed/quEtzzf4p_4?start=0&amp;end=2580&amp;rel=0&amp;enablejsapi=1" title="Psalm 43 - Pastor Ben Cloud - October 25, 2026" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen>
     </iframe>
 
   </div>
-
-</div>
 
 </article>
   <article class="message-card">
 
   <div class="message-info">
 
-  <h2>Psalm 46 — God Is Our Refuge and Our Strength</h2>
+  <h3>Psalm 46 — God Is Our Refuge and Our Strength</h3>
 
   <p>
     <strong>Guest Speaker:</strong> Casey Cooper<br>
@@ -630,28 +684,22 @@
     and our ever-present help in times of trouble.
   </p>
 
- <div style="position:relative; width:100%; max-width:560px;
-            aspect-ratio:16/9; margin:20px auto 0;">
-
-    <iframe loading="lazy"
-      src="https://www.youtube.com/embed/XnHLMiWZ0Qo?start=89&end=1563"
-      title="Psalm 46 - God Is Our Refuge and Our Strength - Casey Cooper - November 15, 2026"
-      style="width:100%; height:100%; border:0; border-radius:8px;"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
-    </iframe>
-
-  </div>
-
-  <p>
+ <p>
     <strong>Message begins:</strong> 1:29<br>
     <strong>Message ends:</strong> 26:03
   </p>
 
 </div>
 
-</article>
-</section>
+<div class="video-container">
+
+    <iframe loading="lazy" src="https://www.youtube.com/embed/XnHLMiWZ0Qo?start=89&amp;end=1563" title="Psalm 46 - God Is Our Refuge and Our Strength - Casey Cooper - November 15, 2026" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen>
+    </iframe>
+
+  </div>
+
+  </article>
+</div></section>
 
   <section class="message-section" id="audio-messages" aria-labelledby="audio-heading">
 

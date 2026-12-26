@@ -12,7 +12,7 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Learn God's Word with Hightower Bible Ministry through verse-by-verse studies, Bible book overviews, and biblical doctrine.">
+  <meta name="description" content="Learn God's Word with Hightower Bible Ministry through Bible book overviews, biblical doctrine, and biblical prophecy.">
   <title>Learn God's Word | Hightower Bible Ministry</title>
 
   <style>
@@ -66,24 +66,24 @@
     .home-link:hover { text-decoration: underline; }
 
     .hero {
-      background: linear-gradient(rgba(11,45,79,.90), rgba(11,45,79,.90)),
-                  linear-gradient(135deg, #2f6f93, #0b2d4f);
+      background: var(--navy);
+      border-bottom: 4px solid var(--gold);
       color: var(--white);
-      padding: 70px 24px;
+      padding: 32px 24px 38px;
       text-align: center;
     }
 
-    .hero .eyebrow {
-      color: #f0d7a3;
+    .hero .subtitle {
+      color: #ffd98b;
       font-weight: bold;
-      text-transform: uppercase;
-      letter-spacing: 1.4px;
-      font-size: .85rem;
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      margin: 0 auto 16px;
+      max-width: 900px;
     }
 
     .hero h1 {
       margin: 10px 0 12px;
-      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
       line-height: 1.15;
     }
 
@@ -97,19 +97,21 @@
     main {
       max-width: 1100px;
       margin: 0 auto;
-      padding: 44px 22px 64px;
+      padding: 26px 22px 44px;
     }
 
     .intro {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 26px;
-      margin-bottom: 30px;
-      box-shadow: 0 4px 14px rgba(0,0,0,.04);
+      margin-bottom: 20px;
     }
 
-    .intro h2 { color: var(--navy); margin-top: 0; }
+    .intro h2 {
+      color: var(--navy);
+      margin: 0;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .intro p { margin: 10px 0 0; }
 
     .pathway-grid {
       display: grid;
@@ -129,12 +131,15 @@
 
     .pathway-card h2 {
       color: var(--navy);
-      margin-top: 0;
-      line-height: 1.25;
+      margin: 0 0 12px;
+      font-size: 1.35rem;
+      line-height: 1.3;
+      overflow-wrap: anywhere;
     }
 
     .pathway-card p {
       flex-grow: 1;
+      margin: 0 0 8px;
       color: var(--muted);
     }
 
@@ -186,26 +191,58 @@
 
     footer p { margin: 4px 0; }
 
+    header nav,
+    .bottom-navigation {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .bottom-navigation {
+      justify-content: center;
+      margin-top: 24px;
+    }
+
+    .bottom-navigation .button { margin-top: 0; }
+
+    a:focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 3px;
+    }
+
+    header a:focus-visible { outline-color: #ffd98b; }
+
+    html { scroll-behavior: smooth; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
     @media (max-width: 800px) {
       .pathway-grid { grid-template-columns: 1fr; }
-      .hero { padding: 52px 18px; }
-      main { padding: 30px 16px 50px; }
+      .hero { padding: 28px 18px 32px; }
+      main { padding: 24px 16px 36px; }
+      .pathway-card { padding: 20px; }
     }
   </style>
 </head>
 
-<body>
+<body id="top">
 
   <header>
     <div class="header-container">
       <div class="brand">Hightower Bible Ministry</div>
-      <a class="home-link" href="index.html">Back to HBM Home</a>
+      <nav aria-label="Main navigation">
+        <a class="home-link" href="index.html">Home</a>
+        <a class="home-link" href="study-library.html">Study Library</a>
+      </nav>
     </div>
   </header>
 
   <section class="hero">
-    <div class="eyebrow">Learn God's Word</div>
-    <h1>Understand What Scripture Says and What It Means</h1>
+    <h1>Learn God's Word</h1>
+    <p class="subtitle">Understand What Scripture Says and What It Means</p>
     <p>
       Hightower Bible Ministry is committed to helping people study the Bible carefully,
       understand biblical truth, and build their lives on the Word of God.
@@ -217,15 +254,14 @@
     <section class="intro">
       <h2>Begin Your Study</h2>
       <p>
-        Choose a study path below. Some resources are available now, while others will
-        be added as Hightower Bible Ministry continues to grow.
+        Choose one of the three study paths below.
       </p>
     </section>
 
     <section class="pathway-grid">
 
     
-     <article class="pathway-card" style="border-top: 5px solid #c59a4a;">
+     <article class="pathway-card available">
         <h2>Bible Book Overviews</h2>
         <p>
           Learn the background, purpose, major themes, structure, and message of
@@ -234,7 +270,7 @@
         <a class="button" href="bible-book-overviews.html">View Bible Book Overviews</a>
       </article>
       
-<article class="pathway-card" style="border-top: 5px solid #c59a4a;">
+<article class="pathway-card available">
 
         <h2>Biblical Truth &amp; Doctrine</h2>
         <p>
@@ -249,7 +285,7 @@
 </a>
 
       </article>
-<article class="pathway-card" style="border-top: 5px solid #c59a4a;">
+<article class="pathway-card available">
 
   <h2>Biblical Prophecy &amp; End Times</h2>
 
@@ -268,13 +304,17 @@
 
     <section class="rhythm">
       <h2>Our Teaching Rhythm</h2>
-      <p><strong>Read it &bull; Understand it &bull; Believe it &bull; Live it</strong></p>
+      <p><strong>Read it &bull; Examine it &bull; Understand it &bull; Believe it &bull; Live it</strong></p>
       <p>
-        God's Word should not only be read but understood; not only understood but
-        believed; and not only believed but lived.
+        God's Word should be read, examined, understood, believed,
+        and lived in our daily lives.
       </p>
     </section>
 
+    <nav class="bottom-navigation" aria-label="Page navigation">
+      <a class="button" href="#top">Return to Top</a>
+      <a class="button" href="study-library.html">Study Library</a>
+    </nav>
   </main>
 
   <footer>

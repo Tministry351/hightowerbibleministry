@@ -14,7 +14,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <meta name="description"
-        content="Bible book overviews from Hightower Bible Ministry. Learn the structure and books of the Old Testament.">
+        content="Bible book overviews from Hightower Bible Ministry. Explore the 39 Old Testament and 27 New Testament books and their available studies.">
 
   <title>Bible Book Overviews | Hightower Bible Ministry</title>
 
@@ -76,11 +76,10 @@
     }
 
     .hero {
-      background:
-        linear-gradient(rgba(11,45,79,.90), rgba(11,45,79,.90)),
-        linear-gradient(135deg, #2f6f93, #0b2d4f);
+      background: var(--navy);
+      border-bottom: 4px solid var(--gold);
       color: var(--white);
-      padding: 68px 24px;
+      padding: 32px 24px 38px;
       text-align: center;
     }
 
@@ -94,7 +93,7 @@
 
     .hero h1 {
       margin: 10px 0 12px;
-      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
       line-height: 1.15;
     }
 
@@ -108,7 +107,7 @@
     main {
       max-width: 1200px;
       margin: 0 auto;
-      padding: 42px 22px 62px;
+      padding: 26px 22px 44px;
     }
 
     .intro {
@@ -128,7 +127,7 @@
 
     .book-grid {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
+      grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 18px;
       align-items: start;
     }
@@ -147,10 +146,116 @@
       margin-top: 0;
       margin-bottom: 18px;
       font-size: 1.15rem;
+      overflow-wrap: anywhere;
     }
 
-    .book-column p {
-      margin: 10px 0;
+    .book-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .book-list li {
+      margin: 0;
+      padding: 4px 0;
+      color: var(--muted);
+      overflow-wrap: anywhere;
+    }
+
+    .book-list a,
+    .book-list a:visited,
+    .available-example {
+      color: var(--blue);
+      font-weight: bold;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .book-list a {
+      display: block;
+      padding: 4px 0;
+    }
+
+    .book-list li:has(a) {
+      padding: 0;
+    }
+
+    .book-list a:hover {
+      color: var(--navy);
+      background: var(--light-blue);
+      border-radius: 4px;
+    }
+
+    header nav,
+    .testament-nav,
+    .bottom-navigation {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .testament-nav,
+    .bottom-navigation {
+      justify-content: center;
+      margin: 0 0 22px;
+    }
+
+    .bottom-navigation {
+      margin: 28px 0 0;
+    }
+
+    .nav-button {
+      display: inline-block;
+      padding: 10px 16px;
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 7px;
+      font-weight: bold;
+      text-align: center;
+      text-decoration: none;
+    }
+
+    .nav-button.gold {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .nav-button:hover {
+      text-decoration: underline;
+    }
+
+    .book-guide {
+      background: var(--light-blue);
+      border-left: 5px solid var(--blue);
+      border-radius: 8px;
+      padding: 14px 20px;
+      margin-bottom: 28px;
+    }
+
+    .book-guide p {
+      margin: 4px 0 0;
+    }
+
+    .next-testament {
+      margin-top: 45px;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 3px;
+    }
+
+    header a:focus-visible {
+      outline-color: #ffd98b;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
     }
 
     .rhythm {
@@ -179,13 +284,13 @@
 
     @media (max-width: 1000px) {
       .book-grid {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
       }
     }
 
     @media (max-width: 700px) {
       .hero {
-        padding: 50px 18px;
+        padding: 28px 18px 32px;
       }
 
       main {
@@ -193,7 +298,7 @@
       }
 
       .book-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
@@ -205,19 +310,20 @@
   </style>
 </head>
 
-<body>
+<body id="top">
 
   <header>
     <div class="header-container">
       <div class="brand">Hightower Bible Ministry</div>
-      <a class="back-link" href="learn-gods-word.html">
-        Back to Learn God's Word
-      </a>
+      <nav aria-label="Main navigation">
+        <a class="back-link" href="index.html">Home</a>
+        <a class="back-link" href="study-library.html">Study Library</a>
+        <a class="back-link" href="learn-gods-word.html">Learn God's Word</a>
+      </nav>
     </div>
   </header>
 
   <section class="hero">
-    <div class="eyebrow">Learn God's Word</div>
 
     <h1>Bible Book Overviews</h1>
 
@@ -228,9 +334,18 @@
   </section>
 
   <main>
+    <nav class="testament-nav" aria-label="Jump to a testament">
+      <a class="nav-button gold" href="#old-testament">Old Testament — 39 Books</a>
+      <a class="nav-button gold" href="#new-testament">New Testament — 27 Books</a>
+    </nav>
 
-    <section class="intro">
-      <h2>The Old Testament — 39 Books</h2>
+    <div class="book-guide">
+      <strong>Choose a book to begin studying.</strong>
+      <p><span class="available-example">Underlined book names</span> have studies available. Plain text indicates future studies.</p>
+    </div>
+
+    <section class="intro" id="old-testament" aria-labelledby="old-heading">
+      <h2 id="old-heading">The Old Testament — 39 Books</h2>
 
       <p>
         The 39 books of the Old Testament can be organized into five major sections.
@@ -241,81 +356,78 @@
 
     <section class="book-grid">
 
-      <div class="book-column">
+            <div class="book-column">
         <h3>Pentateuch</h3>
-        <p>
-  <a href="genesis-overview.html">Genesis</a>
-</p>
-<p>
-  <a href="exodus-overview.html">Exodus</a>
-</p>
-        
-        <p>Leviticus</p>
-        <p>Numbers</p>
-        <p>Deuteronomy</p>
+        <ul class="book-list">
+          <li><a href="genesis-overview.html">Genesis</a></li>
+          <li><a href="exodus-overview.html">Exodus</a></li>
+          <li>Leviticus</li>
+          <li>Numbers</li>
+          <li>Deuteronomy</li>
+        </ul>
       </div>
 
-      <div class="book-column">
+            <div class="book-column">
         <h3>Historical Books</h3>
-       <p>
-      <a href="joshua-overview.html">
-    Joshua
-  </a>
-</p>
-        <p>Judges</p>
-        <p>Ruth</p>
-        <p>1 Samuel</p>
-        <p>2 Samuel</p>
-        <p>1 Kings</p>
-        <p>2 Kings</p>
-        <p>1 Chronicles</p>
-        <p>2 Chronicles</p>
-        <p>Ezra</p>
-        <p>Nehemiah</p>
-        <p>Esther</p>
+        <ul class="book-list">
+          <li><a href="joshua-overview.html">Joshua</a></li>
+          <li>Judges</li>
+          <li>Ruth</li>
+          <li>1 Samuel</li>
+          <li>2 Samuel</li>
+          <li>1 Kings</li>
+          <li>2 Kings</li>
+          <li>1 Chronicles</li>
+          <li>2 Chronicles</li>
+          <li>Ezra</li>
+          <li>Nehemiah</li>
+          <li>Esther</li>
+        </ul>
       </div>
 
-      <div class="book-column">
+            <div class="book-column">
         <h3>Poetry &amp; Wisdom</h3>
-       <p>
-  <a href="job-overview.html">Job</a>
-</p>
-       <p>
-  <a href="psalms-overview.html">Psalms</a>
-</p>
-        <p>Proverbs</p>
-        <p>Ecclesiastes</p>
-        <p>Song of Solomon</p>
+        <ul class="book-list">
+          <li><a href="job-overview.html">Job</a></li>
+          <li><a href="psalms-overview.html">Psalms</a></li>
+          <li>Proverbs</li>
+          <li>Ecclesiastes</li>
+          <li>Song of Solomon</li>
+        </ul>
       </div>
 
-      <div class="book-column">
+            <div class="book-column">
         <h3>Major Prophets</h3>
-        <p>Isaiah</p>
-        <p>Jeremiah</p>
-        <p>Lamentations</p>
-        <p>Ezekiel</p>
-        <p>Daniel</p>
+        <ul class="book-list">
+          <li>Isaiah</li>
+          <li>Jeremiah</li>
+          <li>Lamentations</li>
+          <li>Ezekiel</li>
+          <li>Daniel</li>
+        </ul>
       </div>
 
-      <div class="book-column">
+            <div class="book-column">
         <h3>Minor Prophets</h3>
-        <p>Hosea</p>
-        <p>Joel</p>
-        <p>Amos</p>
-        <p>Obadiah</p>
-        <p>Jonah</p>
-        <p>Micah</p>
-        <p>Nahum</p>
-        <p>Habakkuk</p>
-        <p>Zephaniah</p>
-        <p>Haggai</p>
-        <p>Zechariah</p>
-        <p>Malachi</p>
+        <ul class="book-list">
+          <li>Hosea</li>
+          <li>Joel</li>
+          <li>Amos</li>
+          <li>Obadiah</li>
+          <li>Jonah</li>
+          <li>Micah</li>
+          <li>Nahum</li>
+          <li>Habakkuk</li>
+          <li>Zephaniah</li>
+          <li>Haggai</li>
+          <li>Zechariah</li>
+          <li>Malachi</li>
+        </ul>
       </div>
 
     </section>
-<section class="intro" style="margin-top: 55px;">
-  <h2>The New Testament — 27 Books</h2>
+<section class="intro next-testament" id="new-testament" aria-labelledby="new-heading">
+  <h2 id="new-heading">The New Testament — 27 Books</h2>
 
   <p>
     The 27 books of the New Testament reveal the coming of Jesus Christ,
@@ -326,58 +438,62 @@
 
 <section class="book-grid">
 
-  <div class="book-column">
-    <h3>Gospels</h3>
-    <p>
-  <a href="matthew-overview.html">Matthew</a>
-</p>
-    <p>Mark</p>
-    <p>Luke</p>
-   <p>
-  <a href="gospel-of-john-overview.html">John</a>
-</p>
-  </div>
+        <div class="book-column">
+        <h3>Gospels</h3>
+        <ul class="book-list">
+          <li><a href="matthew-overview.html">Matthew</a></li>
+          <li>Mark</li>
+          <li>Luke</li>
+          <li><a href="gospel-of-john-overview.html">John</a></li>
+        </ul>
+      </div>
 
-  <div class="book-column">
-    <h3>History</h3>
-    <p>
-  <a href="acts-overview.html">Acts</a>
-</p>
-  </div>
+        <div class="book-column">
+        <h3>History</h3>
+        <ul class="book-list">
+          <li><a href="acts-overview.html">Acts</a></li>
+        </ul>
+      </div>
 
-  <div class="book-column">
-    <h3>Paul's Letters</h3>
-   <p><a href="romans-overview.html">Romans</a></p>
-    <p>1 Corinthians</p>
-    <p>2 Corinthians</p>
-    <p>Galatians</p>
-    <p>Ephesians</p>
-    <p>Philippians</p>
-    <p>Colossians</p>
-    <p>1 Thessalonians</p>
-    <p>2 Thessalonians</p>
-    <p>1 Timothy</p>
-    <p>2 Timothy</p>
-    <p>Titus</p>
-    <p>Philemon</p>
-  </div>
+        <div class="book-column">
+        <h3>Paul's Letters</h3>
+        <ul class="book-list">
+          <li><a href="romans-overview.html">Romans</a></li>
+          <li>1 Corinthians</li>
+          <li>2 Corinthians</li>
+          <li>Galatians</li>
+          <li>Ephesians</li>
+          <li>Philippians</li>
+          <li>Colossians</li>
+          <li>1 Thessalonians</li>
+          <li>2 Thessalonians</li>
+          <li>1 Timothy</li>
+          <li>2 Timothy</li>
+          <li>Titus</li>
+          <li>Philemon</li>
+        </ul>
+      </div>
 
-  <div class="book-column">
-    <h3>General Letters</h3>
-    <p>Hebrews</p>
-    <p>James</p>
-    <p>1 Peter</p>
-    <p>2 Peter</p>
-    <p>1 John</p>
-    <p>2 John</p>
-    <p>3 John</p>
-    <p>Jude</p>
-  </div>
+        <div class="book-column">
+        <h3>General Letters</h3>
+        <ul class="book-list">
+          <li>Hebrews</li>
+          <li>James</li>
+          <li>1 Peter</li>
+          <li>2 Peter</li>
+          <li>1 John</li>
+          <li>2 John</li>
+          <li>3 John</li>
+          <li>Jude</li>
+        </ul>
+      </div>
 
-  <div class="book-column">
-    <h3>Prophecy</h3>
-    <p>Revelation</p>
-  </div>
+        <div class="book-column">
+        <h3>Prophecy</h3>
+        <ul class="book-list">
+          <li>Revelation</li>
+        </ul>
+      </div>
 
 </section>
     <section class="rhythm">
@@ -385,17 +501,21 @@
 
       <p>
         <strong>
-          Read it &bull; Understand it &bull; Believe it &bull; Live it
+          Read it &bull; Examine it &bull; Understand it &bull; Believe it &bull; Live it
         </strong>
       </p>
 
       <p>
-        God's Word should not only be read but understood;
-        not only understood but believed;
-        and not only believed but lived.
+        God's Word should be read, examined, understood, believed,
+        and lived in our daily lives.
       </p>
     </section>
 
+    <nav class="bottom-navigation" aria-label="Page navigation">
+      <a class="nav-button" href="#top">Return to Top</a>
+      <a class="nav-button" href="study-library.html">Study Library</a>
+      <a class="nav-button" href="learn-gods-word.html">Learn God's Word</a>
+    </nav>
   </main>
 
   <footer>

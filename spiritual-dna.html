@@ -14,56 +14,308 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Our Spiritual DNA | Hightower Bible Ministry</title>
 <style>
-:root {--navy:#0e304e;--gold:#c59a4a;--ink:#19334a;--paper:#f6f8fb;}
-* {box-sizing:border-box}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:#1d2a34;line-height:1.75}
-header{background:#0d2c4b;color:white}
-.header-inner{max-width:1100px;margin:auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.brand{font-weight:700;font-size:19px}
-a{color:inherit}.back{font-weight:600;text-decoration:none}.back:hover{text-decoration:underline}
-.hero{background:linear-gradient(115deg,#0d2c4b,#1e537d);padding:58px 24px 64px;text-align:center;color:white;border-bottom:4px solid var(--gold)}
-.eyebrow{color:#f5c470;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
-h1{font-size:clamp(32px,5vw,52px);line-height:1.17;margin:12px 0}
-.hero p{max-width:680px;margin:15px auto 0}
-main{max-width:980px;margin:42px auto 64px;padding:0 20px}
-.intro{background:#fff8ea;border-left:5px solid var(--gold);border-radius:10px;padding:20px 24px;margin-bottom:26px}
-.principle{background:white;margin-bottom:20px;padding:25px 28px;border-radius:10px;border:1px solid #dce5eb;box-shadow:0 2px 8px rgba(17,43,64,.045)}
-.principle h2{color:var(--navy);font-size:21px;line-height:1.35;margin:0 0 13px}
-.principle .number{color:#956920}
-.principle p{margin:0;white-space:normal;font-size:16px}
-footer{background:var(--navy);color:#f3f7fa;text-align:center;padding:24px 12px;font-size:14px}
-@media(max-width:640px){.principle{padding:20px}.hero{padding:40px 18px}.header-inner{padding:16px}}
-@media print{body{background:white}.principle{box-shadow:none;break-inside:avoid}header,.hero,footer{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
-</style>
+    :root {
+      --navy: #0b2d4f;
+      --blue: #2f6f93;
+      --gold: #c59a4a;
+      --light-blue: #edf5fa;
+      --light-gold: #faf4e8;
+      --white: #ffffff;
+      --text: #1f2937;
+      --muted: #5f6b76;
+      --border: #d3dce4;
+      --page: #f7f9fb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--page);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--navy);
+      color: var(--white);
+      padding: 18px 24px;
+    }
+
+    .header-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+.brand {
+  font-size: 1.15rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+}
+    
+
+    .back-link {
+      color: var(--white);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+.hero {
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+      padding: 32px 24px 38px;
+      border-bottom: 4px solid var(--gold);
+    }
+    
+      
+    .hero .tagline {
+      color: #ffd98b;
+      font-weight: bold;
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      margin: 0;
+    }
+
+    .hero h1 {
+      margin: 10px auto 12px;
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      line-height: 1.2;
+    }
+
+    .hero .description {
+      max-width: 850px;
+      margin: 16px auto 0;
+      color: #eef5fa;
+      font-size: 1.1rem;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 26px 22px 44px;
+    }
+
+    .intro {
+      background: var(--light-gold);
+      border-left: 5px solid var(--gold);
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 30px;
+    }
+
+    .intro strong { display: block; color: var(--navy); margin-bottom: 6px; }
+    .intro h2 {
+      color: var(--navy);
+      margin-top: 0;
+    }
+
+    .principle {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--gold);
+      border-radius: 12px;
+      padding: 26px;
+      margin-bottom: 22px;
+      box-shadow: 0 4px 14px rgba(0,0,0,.05);
+    }
+
+    .principle .number { color: #806020; }
+
+    .principle p { margin: 0; }
+    .principle h2 {
+      color: var(--navy);
+      margin: 0 0 12px;
+      line-height: 1.3;
+      font-size: 1.3rem;
+    }
+
+
+
+    .top-button {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .top-button a {
+      display: inline-block;
+      background: var(--navy);
+      color: var(--white);
+      text-decoration: none;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .top-button a:hover {
+      background: var(--blue);
+    }
+
+    footer {
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+      padding: 26px 18px;
+    }
+
+    footer p {
+      margin: 4px 0;
+    }
+
+    @media (max-width: 700px) {
+      .hero {
+        padding: 28px 18px 32px;
+      }
+
+      main {
+        padding: 24px 16px 36px;
+      }
+
+      .principle {
+        padding: 21px;
+      }
+    }
+    .brand { gap: 12px; }
+    .header-nav { display: flex; flex-wrap: wrap; gap: 12px; }
+    .contents {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 24px;
+    }
+    .contents h2 { color: var(--navy); margin: 0 0 16px; }
+    .contents-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .contents-grid li { display: flex; min-width: 0; }
+    .contents-grid a {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 10px 15px;
+      border-radius: 7px;
+      background: var(--navy);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: bold;
+      line-height: 1.4;
+    }
+    .contents-grid a:hover { background: var(--blue); text-decoration: underline; }
+    .contents-grid .number { color: #ffd98b; flex: 0 0 1.4rem; }
+    .principle, .contents { scroll-margin-top: 20px; }
+    .principle:target { outline: 2px solid var(--gold); outline-offset: 3px; }
+    .contents-return { display: inline-block; margin-top: 14px; color: var(--navy); font-size: .9rem; }
+    .top-button { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .top-button a { display: inline-flex; min-height: 48px; align-items: center; }
+    a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+    header a:focus-visible, .contents-grid a:focus-visible { outline-color: var(--gold); }
+    @media (max-width: 650px) { .contents-grid { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      header, .contents, .contents-return, .top-button { display: none; }
+      .hero { background: white; color: black; padding: 12px 0; }
+      .hero .tagline, .hero .description { color: black; }
+      main { max-width: none; padding: 10px 0; }
+      footer { background: white; color: black; }
+      .principle { box-shadow: none; }
+      .principle:target { outline: none; }
+    }
+  </style>
 </head>
 
 <body id="top">
 
-<header><div class="header-inner"><div class="brand">Hightower Bible Ministry</div><a class="back" href="index.html#about">← Back to About</a></div></header>
-<div class="hero"><div class="eyebrow">The principles that guide our ministry</div><h1>Our Spiritual DNA</h1><p>The ten biblical commitments that shape how Hightower Bible Ministry teaches, serves, and lives God's Word.</p></div>
+<header>
+  <div class="header-container">
+    <div class="brand">Hightower Bible Ministry</div>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a class="back-link" href="index.html">Home</a>
+      <a class="back-link" href="index.html#about">About Us</a>
+      <a class="back-link" href="statement-of-faith.html">Statement of Faith</a>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+  <h1>Our Spiritual DNA</h1>
+  <p class="tagline">The Principles That Guide Our Ministry</p>
+  <p class="description">The ten biblical commitments that shape how Hightower Bible Ministry teaches, serves, and lives God's Word.</p>
+</section>
 <main>
 <div class="intro"><strong>The Spiritual DNA Principles of Hightower Bible Ministry</strong><div>These ten principles are presented with the complete teaching content from the ministry's original document.</div></div>
-<section class="principle" id="principle-1"><h2><span class="number">Principle 1.</span> God’s Glory is our Highest Purpose</h2><p>We play a very important role in God&#x27;s Kingdom as the Apostle Paul says in 1 Corinthians 10:31, “whatever you do, do all to the glory of God”. Also, in Ephesians 5:27, that He (Christ) might present her to Himself a glorious church, not having spot or wrinkle or any such thing, but that she should be holy and without blemish. Glorifying God is our highest priority.</p></section>
-<section class="principle" id="principle-2"><h2><span class="number">Principle 2.</span> God&#x27;s Word Is Our Final Authority</h2><p>We read in 2 Timothy 3:16-17, “All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness, that the man of God may be complete, equipped for every good work” . God is our ultimate authority who gives us the Scriptures so they would be the final authority over our lives.</p></section>
-<section class="principle" id="principle-3"><h2><span class="number">Principle 3.</span> Jesus Christ Is the Center of Our Message</h2><p>Following Jesus is the only way to receive salvation. So, what does the Bible say, Romans 10:9, “if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved ”. Also, what did God do, in John 3:16, &quot;For God so loved the world, that he gave his only Son, that whoever believes in Him should not perish but have eternal life”. These two scriptures in the Bible, give this Ministry the foundation to stand on. John 14:6 Jesus said to him, &quot;I am the way, and the truth, and the life. No one comes to the Father except through me”. Acts 4:12, we read “there is salvation in no one else, for there is no other name under heaven given among men by which we must be saved.&quot; “As we follow Christ and obey His Word, we trust in His promise to be with us always.” God will use Hightower Bible Ministry as a tool and resource for accurately preaching and teaching the word of God.</p></section>
-<section class="principle" id="principle-4"><h2><span class="number">Principle 4.</span> The Holy Spirit Empowers Our Ministry</h2><p>We teach the Holy Spirit is God the third person of the Trinity. Scriptures confirm the nature of the Holy Spirit. When Peter said, in Acts 5:3-4, “Ananias, why has Satan filled your heart to lie to the Holy Spirit and to keep back for yourself part of the proceeds of the land? While it remained unsold, did it not remain your own? And after it was sold, was it not at your disposal? Why is it that you have contrived this deed in your heart? You have not lied to man but to God”, Here we see the Holy Spirit can be lied to. In Ephesians 4:30, “ And do not grieve the Holy Spirit of God, by whom you were sealed for the day of redemption”. “The Holy Spirit can grieve, demonstrating that He is a divine Person and not merely an impersonal force or power.” The Holy Spirit helps us to pray, “He convicts the world concerning sin, righteousness, and judgment, and He guides believers into truth”. He gives us directions to follow the way of God and not the way of the world.</p></section>
-<section class="principle" id="principle-5"><h2><span class="number">Principle 5.</span> Our Mission is The Gospel</h2><p>The good news of Jesus Christ and what God has accomplished through the death, burial, and resurrection of His Son for sinners. God loves us so much that He sent His Son to suffer the wrath for our sins. The Apostle Paul said 1 Corinthians 15:3-4, “For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, and that He was buried, and that He rose again the third day according to the Scriptures”. Jesus&#x27;s resurrection verifies the fact He paid the full price for our sins. So, the good news is Christ is our risen Savior.</p></section>
-<section class="principle" id="principle-6"><h2><span class="number">Principle 6.</span> Discipleship is Our Calling</h2><p>Every follower of Jesus is called to follow Him faithfully and participate in making disciples. Matthew 28:19-20 , “Go therefore and make disciples of all the nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all things that I have commanded you; and lo, I am with you always, even to the end of the age.&quot; In Matthew 28:18 , &quot;All authority has been given to Me in heaven and on earth”. Because all authority in heaven and on earth belongs to Jesus Christ, He commissions His followers to go and make disciples of all nations.”</p></section>
-<section class="principle" id="principle-7"><h2><span class="number">Principle 7.</span> Truth must be lived</h2><p>John 14:6 , Jesus said &quot;I am the way, the truth, and the life. No one comes to the Father except through Me”. Jesus didn&#x27;t just explain the truth; He is the Truth. We walk by faith and live out the truth by modeling the decision-making people of God. James 1:22, “Be doers of the word, and not hearers only, deceiving yourselves”. Our hearts must remain receptive and teachable, continually receiving and applying God&#x27;s Word.</p></section>
-<section class="principle" id="principle-8"><h2><span class="number">Principle 8.</span> The Church is God&#x27;s Design</h2><p>We are the body of Christ who exist for the equipping of the saints for the work of ministry, for the edifying of the body of Christ, Ephesians 4:12 . 1 Corinthians 12:12, For as the body is one and has many members, but all the members of that one body, being many, are one body, so also is Christ . God uses the human body to illustrate the need for unity and diversity that exists in the church. God uses the Church as His instrument to proclaim the Gospel, stand for truth, and resist the spiritual forces of evil.</p></section>
-<section class="principle" id="principle-9"><h2><span class="number">Principle 9.</span> Grace and Truth Guide our Ministry</h2><p>John 1:14 , “And the Word became flesh and dwelt among us, and we beheld His glory, the glory as of the Only Begotten of the Father, full of grace and truth”. Grace isn&#x27;t something God gives after we realized we don&#x27;t deserve it. Grace is God&#x27;s unmerited favor toward undeserving sinners, ultimately displayed in Jesus Christ. “ John 1:17 reminds us that grace and truth came through Jesus Christ.”. And the best is Ephesians 2:8-9 , “For by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, lest anyone should boast”. Our ministry is committed to proclaiming the truth of Jesus Christ so that people may understand and respond by faith to the saving grace God freely offers through Him .</p></section>
-<section class="principle" id="principle-10"><h2><span class="number">Principle 10.</span> Christ’s Return Gives us Hope</h2><p>We believe heaven is our hope and God&#x27;s plan. 1 Thessalonians 4:16-17 , “For the Lord Himself will descend from heaven with a shout, with the voice of an archangel, and with the trumpet of God. And the dead in Christ will rise first. Then we who are alive and remain shall be caught up together with them in the clouds to meet the Lord in the air. And thus, we shall always be with the Lord”. 1 John 3:2-3 , “ Beloved, now we are children of God; and it has not yet been revealed what we shall be, but we know that when He is revealed, we shall be like Him, for we shall see Him as He is, and everyone who has this hope in Him purifies himself, just as He is pure”. With the anticipation of Christ’s return our hope motivates us to live our lives pure, set apart and devoted to God. Hope is essential to help us persevere through difficult times. Without hope we can give up, we believe our ultimate hope is Jesus Christ and His promised return.</p></section>
+<nav class="contents" id="contents" aria-labelledby="contents-title">
+  <h2 id="contents-title">Table of Contents</h2>
+  <ol class="contents-grid">
+    <li><a href="#principle-1"><span class="number">1.</span><span>God’s Glory is our Highest Purpose</span></a></li>
+    <li><a href="#principle-2"><span class="number">2.</span><span>God&#x27;s Word Is Our Final Authority</span></a></li>
+    <li><a href="#principle-3"><span class="number">3.</span><span>Jesus Christ Is the Center of Our Message</span></a></li>
+    <li><a href="#principle-4"><span class="number">4.</span><span>The Holy Spirit Empowers Our Ministry</span></a></li>
+    <li><a href="#principle-5"><span class="number">5.</span><span>Our Mission is The Gospel</span></a></li>
+    <li><a href="#principle-6"><span class="number">6.</span><span>Discipleship is Our Calling</span></a></li>
+    <li><a href="#principle-7"><span class="number">7.</span><span>Truth must be lived</span></a></li>
+    <li><a href="#principle-8"><span class="number">8.</span><span>The Church is God&#x27;s Design</span></a></li>
+    <li><a href="#principle-9"><span class="number">9.</span><span>Grace and Truth Guide our Ministry</span></a></li>
+    <li><a href="#principle-10"><span class="number">10.</span><span>Christ’s Return Gives us Hope</span></a></li>
+  </ol>
+</nav>
+<section class="principle" id="principle-1"><h2><span class="number">Principle 1.</span> God’s Glory is our Highest Purpose</h2><p>We play a very important role in God&#x27;s Kingdom as the Apostle Paul says in 1 Corinthians 10:31, “whatever you do, do all to the glory of God”. Also, in Ephesians 5:27, that He (Christ) might present her to Himself a glorious church, not having spot or wrinkle or any such thing, but that she should be holy and without blemish. Glorifying God is our highest priority.</p>
+  <a class="contents-return" href="#contents">Return to Contents</a>
+</section>
+<section class="principle" id="principle-2"><h2><span class="number">Principle 2.</span> God&#x27;s Word Is Our Final Authority</h2><p>We read in 2 Timothy 3:16-17, “All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness, that the man of God may be complete, equipped for every good work” . God is our ultimate authority who gives us the Scriptures so they would be the final authority over our lives.</p>
+  <a class="contents-return" href="#contents">Return to Contents</a>
+</section>
+<section class="principle" id="principle-3"><h2><span class="number">Principle 3.</span> Jesus Christ Is the Center of Our Message</h2><p>Following Jesus is the only way to receive salvation. So, what does the Bible say, Romans 10:9, “if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved ”. Also, what did God do, in John 3:16, &quot;For God so loved the world, that he gave his only Son, that whoever believes in Him should not perish but have eternal life”. These two scriptures in the Bible, give this Ministry the foundation to stand on. John 14:6 Jesus said to him, &quot;I am the way, and the truth, and the life. No one comes to the Father except through me”. Acts 4:12, we read “there is salvation in no one else, for there is no other name under heaven given among men by which we must be saved.&quot; “As we follow Christ and obey His Word, we trust in His promise to be with us always.” God will use Hightower Bible Ministry as a tool and resource for accurately preaching and teaching the word of God.</p>
+  <a class="contents-return" href="#contents">Return to Contents</a>
+</section>
+<section class="principle" id="principle-4"><h2><span class="number">Principle 4.</span> The Holy Spirit Empowers Our Ministry</h2><p>We teach the Holy Spirit is God the third person of the Trinity. Scriptures confirm the nature of the Holy Spirit. When Peter said, in Acts 5:3-4, “Ananias, why has Satan filled your heart to lie to the Holy Spirit and to keep back for yourself part of the proceeds of the land? While it remained unsold, did it not remain your own? And after it was sold, was it not at your disposal? Why is it that you have contrived this deed in your heart? You have not lied to man but to God”, Here we see the Holy Spirit can be lied to. In Ephesians 4:30, “ And do not grieve the Holy Spirit of God, by whom you were sealed for the day of redemption”. “The Holy Spirit can grieve, demonstrating that He is a divine Person and not merely an impersonal force or power.” The Holy Spirit helps us to pray, “He convicts the world concerning sin, righteousness, and judgment, and He guides believers into truth”. He gives us directions to follow the way of God and not the way of the world.</p>
+  <a class="contents-return" href="#contents">Return to Contents</a>
+</section>
+<section class="principle" id="principle-5"><h2><span class="number">Principle 5.</span> Our Mission is The Gospel</h2><p>The good news of Jesus Christ and what God has accomplished through the death, burial, and resurrection of His Son for sinners. God loves us so much that He sent His Son to suffer the wrath for our sins. The Apostle Paul said 1 Corinthians 15:3-4, “For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, and that He was buried, and that He rose again the third day according to the Scriptures”. Jesus&#x27;s resurrection verifies the fact He paid the full price for our sins. So, the good news is Christ is our risen Savior.</p>
+  <a class="contents-return" href="#contents">Return to Contents</a>
+</section>
+<section class="principle" id="principle-6"><h2><span class="number">Principle 6.</span> Discipleship is Our Calling</h2><p>Every follower of Jesus is called to follow Him faithfully and participate in making disciples. Matthew 28:19-20 , “Go therefore and make disciples of all the nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all things that I have commanded you; and lo, I am with you always, even to the end of the age.&quot; In Matthew 28:18 , &quot;All authority has been given to Me in heaven and on earth”. Because all authority in heaven and on earth belongs to Jesus Christ, He commissions His followers to go and make disciples of all nations.”</p>
+  <a class="contents-return" href="#contents">Return to Contents</a>
+</section>
+<section class="principle" id="principle-7"><h2><span class="number">Principle 7.</span> Truth must be lived</h2><p>John 14:6 , Jesus said &quot;I am the way, the truth, and the life. No one comes to the Father except through Me”. Jesus didn&#x27;t just explain the truth; He is the Truth. We walk by faith and live out the truth by modeling the decision-making people of God. James 1:22, “Be doers of the word, and not hearers only, deceiving yourselves”. Our hearts must remain receptive and teachable, continually receiving and applying God&#x27;s Word.</p>
+  <a class="contents-return" href="#contents">Return to Contents</a>
+</section>
+<section class="principle" id="principle-8"><h2><span class="number">Principle 8.</span> The Church is God&#x27;s Design</h2><p>We are the body of Christ who exist for the equipping of the saints for the work of ministry, for the edifying of the body of Christ, Ephesians 4:12 . 1 Corinthians 12:12, For as the body is one and has many members, but all the members of that one body, being many, are one body, so also is Christ . God uses the human body to illustrate the need for unity and diversity that exists in the church. God uses the Church as His instrument to proclaim the Gospel, stand for truth, and resist the spiritual forces of evil.</p>
+  <a class="contents-return" href="#contents">Return to Contents</a>
+</section>
+<section class="principle" id="principle-9"><h2><span class="number">Principle 9.</span> Grace and Truth Guide our Ministry</h2><p>John 1:14 , “And the Word became flesh and dwelt among us, and we beheld His glory, the glory as of the Only Begotten of the Father, full of grace and truth”. Grace isn&#x27;t something God gives after we realized we don&#x27;t deserve it. Grace is God&#x27;s unmerited favor toward undeserving sinners, ultimately displayed in Jesus Christ. “ John 1:17 reminds us that grace and truth came through Jesus Christ.”. And the best is Ephesians 2:8-9 , “For by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, lest anyone should boast”. Our ministry is committed to proclaiming the truth of Jesus Christ so that people may understand and respond by faith to the saving grace God freely offers through Him .</p>
+  <a class="contents-return" href="#contents">Return to Contents</a>
+</section>
+<section class="principle" id="principle-10"><h2><span class="number">Principle 10.</span> Christ’s Return Gives us Hope</h2><p>We believe heaven is our hope and God&#x27;s plan. 1 Thessalonians 4:16-17 , “For the Lord Himself will descend from heaven with a shout, with the voice of an archangel, and with the trumpet of God. And the dead in Christ will rise first. Then we who are alive and remain shall be caught up together with them in the clouds to meet the Lord in the air. And thus, we shall always be with the Lord”. 1 John 3:2-3 , “ Beloved, now we are children of God; and it has not yet been revealed what we shall be, but we know that when He is revealed, we shall be like Him, for we shall see Him as He is, and everyone who has this hope in Him purifies himself, just as He is pure”. With the anticipation of Christ’s return our hope motivates us to live our lives pure, set apart and devoted to God. Hope is essential to help us persevere through difficult times. Without hope we can give up, we believe our ultimate hope is Jesus Christ and His promised return.</p>
+  <a class="contents-return" href="#contents">Return to Contents</a>
+</section>
+<nav class="top-button" aria-label="Page navigation">
+  <a href="#top">Return to Top</a>
+  <a href="statement-of-faith.html">Statement of Faith</a>
+  <a href="index.html#about">About Us</a>
+  <a href="index.html">Return to HBM Home</a>
+</nav>
 </main>
-  
-<div style="text-align:center; margin:30px 0;">
-  <a href="#top"
-     style="display:inline-block; background-color:#c59a4a;
-            color:#0b2d4f; padding:12px 24px;
-            border-radius:8px; text-decoration:none;
-            font-weight:bold;">
-    ↑ Back to Top
-  </a>
-</div>
-
-  
-  <footer>Hightower Bible Ministry | Our Spiritual DNA</footer></body></html>
+<footer>Hightower Bible Ministry | Our Spiritual DNA</footer></body></html>
